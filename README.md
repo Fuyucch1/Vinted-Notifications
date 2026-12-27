@@ -16,6 +16,13 @@ curl -O https://raw.githubusercontent.com/Fuyucch1/Vinted-Notifications/main/doc
 docker-compose up -d
 ```
 
+On Windows PowerShell, use:
+
+```powershell
+Invoke-WebRequest -Uri "https://raw.githubusercontent.com/Fuyucch1/Vinted-Notifications/main/docker-compose.yml" -OutFile "docker-compose.yml" -UseBasicParsing
+docker-compose up -d
+```
+
 Then open [http://localhost:8000](http://localhost:8000) in your browser.
 
 ---
